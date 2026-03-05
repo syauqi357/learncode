@@ -16,6 +16,9 @@ app.get("/", (req,res) => {
 app.get("/fire", (req,res) => {
     res.send("hello fire")
 })
+app.get("/water", (req,res) => {
+    res.send("hello air")
+})
 
 app.listen(port, () => {
   console.log(`Server is running on ${host}:${port}`)
